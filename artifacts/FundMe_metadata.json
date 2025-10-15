@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.18+commit.87f61d96"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "fund",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "minimumUsd",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Contracts/FundMe.sol": "FundMe"
+		},
+		"evmVersion": "paris",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Contracts/FundMe.sol": {
+			"keccak256": "0x8e259d7f1de33edf8f3e616334aad1e31cc22c39f7f74947e0e8efb41b9646e2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4f7b883f288c5a2797fa5ebf613bfd2b5ef09d236bf35ed20511a37ee9ae76a6",
+				"dweb:/ipfs/QmQbjZwnP6JUGu1kBn2Z5BpUB3LJnQ9zRV4hR6daJDhMV3"
+			]
+		}
+	},
+	"version": 1
+}
